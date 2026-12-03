@@ -232,3 +232,5 @@ static/uploads/*
 saved_models/7615*.pth
 saved_models/*vgg16*.pth
 *.docx
+*.docx
+*.docx
